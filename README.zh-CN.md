@@ -1,61 +1,65 @@
-# Hi, I'm Phoebe 👋
+# 你好，我是 Phoebe 👋
 
-**[English](README.md)** · 中文
+[English](README.md) · **中文**
 
-我是一名 AI 产品经理，在 AI、全球产品、商业与媒体系统的交叉地带探索。
+**AI 产品经理。** 我能把 AI 产品从想法做到上线、开始收费，增长也自己做：定位、SEO、支付和用户反馈闭环。
 
-我尤其关注一个问题：AI 如何把零散的信号、创作直觉和商业直觉，变成能复利增长的系统。我做的绝大多数东西，都落在媒体、分发与产品杠杆的交界处。
+同时是抖音、B 站和 YouTube 博主，正在做下一条爆款。
 
-🐦 [X](https://x.com/HunterKilig)
+之前在 Labring 先后担任 **FastGPT 产品增长负责人**（AI Agent 平台）和 **Sealos 全球增长经理**（AI 原生云平台）。
 
----
-
-## ⭐ 精选项目
-
-### AI × 视觉产品
-
-🎨 [**Facetry**](https://facetry.beauty) — 上传一张自拍，得到 12 季个人配色分析 + 面型报告。免费试用，一次付费解锁。
-
-🖌️ [**ColorPagemaker**](https://colorpagemaker.com) — AI 配色页生成器，做可打印的涂色活动书。
-
-🌙 [**Birthchartly**](https://birthchartly.com) — 出生星盘站点，配套自研的星盘计算引擎。
-
-🎬 **EraseKit** — AI 图像 / 视频擦除 SaaS：去掉图片和视频里的人物、物体、文字与水印。
-
-🖼️ **ImgAny** — 多图参考视频生成器。**👤 FaceShape AI** — 面型分析原型。
-
-### AI × 技能（开源）
-
-📚 [**weread-omni**](https://github.com/Fmaverick/weread-omni) — 微信读书 40 项操作的一个统一入口：agent skill + TypeScript SDK + CLI。
-
-🌱 [**open-growth-skills**](https://github.com/Fmaverick/open-growth-skills) — 把增长方法论拆解成 AI agent 技能的合集。
-
-📖 **雅思 / PTE 教练技能** — 本地优先的备考 AI 教练与个人仪表板，不需要账号，数据不上云。
-
-### AI × 商业
-
-💼 [**boss-agent-cli**](https://github.com/Fmaverick/boss-agent-cli) — 面向求职与招聘工作流的 agent-first CLI。
-
-📊 **Analytics Hub MCP** — 本地 MCP 服务，把碎片化的 GA4 / Search Console / Clarity 信号，转成更好用的产品与商业判断。
-
-### AI × 产品
-
-🧠 **Self-evolution agent** — 把 agent 当成自己长期成长与操作层的一种探索。
-
-🎮 [**genshin_ooc**](https://github.com/Fmaverick/genshin_ooc) — 一个更偏有趣表达的互动系统探索。
-
-🎨 [**cover-generator**](https://github.com/Fmaverick/cover-generator) — 面向小红书创作者的 AI 封面生成。
+📮 Rickesty1@gmail.com · 🐦 [X](https://x.com/HunterKilig)
 
 ---
+
+## ✨ 重点作品：[Facetry](https://facetry.beauty)
+
+上传一张自拍，得到 12 季型个人色彩和脸型报告。我一个人把它从想法做到面向海外上线收费，是我最用心的产品。
+
+## 💼 工作经历
+
+**FastGPT 产品增长负责人** · Labring · 2025.01 – 2025.07
+
+- 用户规模从 13 万增长到 20 万+，季度 SaaS 收入从 20 万元提升到 33 万元（+65%）。
+- 主导商业套餐与优惠券系统改版，配合大促 2 天带来 13.9 万元直接营收。
+- 从 0 搭建私域：2 个核心飞书群（7,000+ 用户）和 83 个企微群。
+
+**Sealos 全球增长经理** · Labring · 2025.07 起 · 已离职
+
+- 负责海外增长，覆盖 SEO、投放、EDM、Discord、X、Reddit。3 个月内自然搜索流量提升 13%，21 个核心关键词进入 Google Top 10，Google / Reddit 投放获客成本降低 17%。
+- 从 0 搭建官方 Discord 开发者社区，做到 1,600+ 成员。
+- 主导 Tentix AI 工单系统的产品定义和上线：51.9% 的工单由 AI 独立解决，用户正向反馈 79%+。
+- 主导 Sealos Brain 0→1 产品定义，配合官网链路优化，注册转化率从不足 10% 提升到 14%。
+
+## 🚀 我做并在运营的 10 个线上产品
+
+| 产品 | 做什么 |
+| --- | --- |
+| [**Facetry**](https://facetry.beauty) | 上传自拍，生成 12 季型个人色彩 + 脸型报告。免费预览，一次性解锁。 |
+| [**ColorPageMaker**](https://colorpagemaker.com) | AI 涂色页生成器，可打印成活动册。 |
+| [**MockPass**](https://mockpass.app) | 护士面试 AI 模拟教练。 |
+| [**Trioza**](https://trioza.chat) | 免注册 AI 角色聊天，支持三角色群聊、可编辑记忆。 |
+| [**Vision Board**](https://visionboard.life) | 写下一个愿望，生成 AI 愿景板、纪念卡片和每日肯定语。 |
+| [**AI Rap Video**](https://airapvideo.cyou) | AI 说唱 MV 生成。 |
+| [**Birthchartly**](https://birthchartly.com) | 星盘网站，排盘用的是我自己写的 TypeScript 引擎。 |
+| [**Ragdoll Soccer**](https://ragdollsoccer.live) | 免费双人物理足球网页游戏。 |
+| [**K2 Climbing Guide**](https://k2climbingguide.com) | K2 攀登指南，靠 SEO 获客的内容站。 |
+| [**StackTruth**](https://stacktruth.app) | AI 视频/图片工具对比：价格、免费额度、水印、商用授权，每一项都链接到官方来源。 |
+
+## 🧰 开源
+
+- [**cover-generator**](https://github.com/Fmaverick/cover-generator)：给小红书博主用的 AI 封面生成。
+- [**vvultimatum_sbs**](https://github.com/Fmaverick/vvultimatum_sbs)：开源社区 Wiki 站。
 
 ## 🛠 我怎么做事
 
-我做的每一个东西——产品仓库、技能包、写作、素材归档——从第一天起就纳入 GitHub 版本管理。这样既留下一条可追溯的演进记录，也直接变成作品集和日后写文章、整理资料时的素材来源。
+- **先上线，再讨论。** 大部分产品两周内上线。没人用就砍，有人付钱就加码。
+- **审美就是产品**，不是最后刷的一层漆。
+- **分发写进产品里。** 我自己就是博主，产品从第一天起就要想好怎么被看见，而不只是能用。
+- **从代码里解放，拥抱商业。**
 
----
+## 🤝 正在看的机会
 
-## 🤝 我关注的机会
+AI 产品经理岗位，尤其是 AI 视频模型与视频应用、AI 应用、出海产品、增长和创作者工具方向。
 
-AI 产品、出海机会、商业化、创作者工具，以及自媒体工作流。
-
-如果你也关心这些，欢迎在 [X](https://x.com/HunterKilig) 上找我。
+猎头和招聘方请发邮件到 Rickesty1@gmail.com。
